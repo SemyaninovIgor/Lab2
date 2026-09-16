@@ -1,0 +1,13 @@
+Каталог: /var
+Подкаталоги:
+backups
+cache
+crash
+lib
+local
+log
+mail
+opt
+snap
+spool
+tmp

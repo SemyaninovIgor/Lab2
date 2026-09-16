@@ -1,0 +1,10 @@
+Пользователь: user
+Список процессов:
+    348       1 Ss   /usr/lib/systemd/systemd --user
+    351     348 S    (sd-pam)
+    377     305 Ss+  -bash
+    436     435 Ss   -bash
+    514     436 S+   /bin/bash ./lab1_v1.sh
+    516     514 R+   ps -u user -o pid=,ppid=,stat=,cmd=
+Количество процессов:
+7
